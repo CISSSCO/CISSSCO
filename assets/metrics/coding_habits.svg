@@ -77,7 +77,7 @@
   <text x="508.0" y="196" class="mono legend" text-anchor="middle">21</text>
   <rect x="521.0" y="154" width="17" height="24" rx="3" fill="url(#barGrad)"/>
   <text x="529.5" y="196" class="mono legend" text-anchor="middle">22</text>
-  <rect x="542.5" y="172" width="17" height="6" rx="3" fill="url(#barGrad)"/>
+  <rect x="542.5" y="166" width="17" height="12" rx="3" fill="url(#barGrad)"/>
   <text x="551.0" y="196" class="mono legend" text-anchor="middle">23</text>
 
   <!-- Right Summary Card -->
