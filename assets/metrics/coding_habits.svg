@@ -45,7 +45,7 @@
   <text x="164.0" y="196" class="mono legend" text-anchor="middle">05</text>
   <rect x="177.0" y="173" width="17" height="5" rx="3" fill="url(#barGrad)"/>
   <text x="185.5" y="196" class="mono legend" text-anchor="middle">06</text>
-  <rect x="198.5" y="158" width="17" height="20" rx="3" fill="url(#barGrad)"/>
+  <rect x="198.5" y="163" width="17" height="15" rx="3" fill="url(#barGrad)"/>
   <text x="207.0" y="196" class="mono legend" text-anchor="middle">07</text>
   <rect x="220.0" y="158" width="17" height="20" rx="3" fill="url(#barGrad)"/>
   <text x="228.5" y="196" class="mono legend" text-anchor="middle">08</text>
