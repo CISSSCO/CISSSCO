@@ -47,35 +47,35 @@
   <text x="185.5" y="196" class="mono legend" text-anchor="middle">06</text>
   <rect x="198.5" y="168" width="17" height="10" rx="3" fill="url(#barGrad)"/>
   <text x="207.0" y="196" class="mono legend" text-anchor="middle">07</text>
-  <rect x="220.0" y="158" width="17" height="20" rx="3" fill="url(#barGrad)"/>
+  <rect x="220.0" y="152" width="17" height="26" rx="3" fill="url(#barGrad)"/>
   <text x="228.5" y="196" class="mono legend" text-anchor="middle">08</text>
-  <rect x="241.5" y="143" width="17" height="35" rx="3" fill="url(#barGrad)"/>
+  <rect x="241.5" y="141" width="17" height="37" rx="3" fill="url(#barGrad)"/>
   <text x="250.0" y="196" class="mono legend" text-anchor="middle">09</text>
-  <rect x="263.0" y="133" width="17" height="45" rx="3" fill="url(#barGrad)"/>
+  <rect x="263.0" y="131" width="17" height="47" rx="3" fill="url(#barGrad)"/>
   <text x="271.5" y="196" class="mono legend" text-anchor="middle">10</text>
-  <rect x="284.5" y="138" width="17" height="40" rx="3" fill="url(#barGrad)"/>
+  <rect x="284.5" y="136" width="17" height="42" rx="3" fill="url(#barGrad)"/>
   <text x="293.0" y="196" class="mono legend" text-anchor="middle">11</text>
-  <rect x="306.0" y="93" width="17" height="85" rx="3" fill="url(#barGrad)"/>
+  <rect x="306.0" y="104" width="17" height="74" rx="3" fill="url(#barGrad)"/>
   <text x="314.5" y="196" class="mono legend" text-anchor="middle">12</text>
-  <rect x="327.5" y="126" width="17" height="52" rx="3" fill="url(#barGrad)"/>
+  <rect x="327.5" y="139" width="17" height="39" rx="3" fill="url(#barGrad)"/>
   <text x="336.0" y="196" class="mono legend" text-anchor="middle">13</text>
-  <rect x="349.0" y="128" width="17" height="50" rx="3" fill="url(#barGrad)"/>
+  <rect x="349.0" y="115" width="17" height="63" rx="3" fill="url(#barGrad)"/>
   <text x="357.5" y="196" class="mono legend" text-anchor="middle">14</text>
-  <rect x="370.5" y="118" width="17" height="60" rx="3" fill="url(#barGrad)"/>
+  <rect x="370.5" y="93" width="17" height="85" rx="3" fill="url(#barGrad)"/>
   <text x="379.0" y="196" class="mono legend" text-anchor="middle">15</text>
-  <rect x="392.0" y="123" width="17" height="55" rx="3" fill="url(#barGrad)"/>
+  <rect x="392.0" y="115" width="17" height="63" rx="3" fill="url(#barGrad)"/>
   <text x="400.5" y="196" class="mono legend" text-anchor="middle">16</text>
-  <rect x="413.5" y="131" width="17" height="47" rx="3" fill="url(#barGrad)"/>
+  <rect x="413.5" y="128" width="17" height="50" rx="3" fill="url(#barGrad)"/>
   <text x="422.0" y="196" class="mono legend" text-anchor="middle">17</text>
-  <rect x="435.0" y="116" width="17" height="62" rx="3" fill="url(#barGrad)"/>
+  <rect x="435.0" y="112" width="17" height="66" rx="3" fill="url(#barGrad)"/>
   <text x="443.5" y="196" class="mono legend" text-anchor="middle">18</text>
-  <rect x="456.5" y="108" width="17" height="70" rx="3" fill="url(#barGrad)"/>
+  <rect x="456.5" y="104" width="17" height="74" rx="3" fill="url(#barGrad)"/>
   <text x="465.0" y="196" class="mono legend" text-anchor="middle">19</text>
-  <rect x="478.0" y="113" width="17" height="65" rx="3" fill="url(#barGrad)"/>
+  <rect x="478.0" y="109" width="17" height="69" rx="3" fill="url(#barGrad)"/>
   <text x="486.5" y="196" class="mono legend" text-anchor="middle">20</text>
-  <rect x="499.5" y="138" width="17" height="40" rx="3" fill="url(#barGrad)"/>
+  <rect x="499.5" y="136" width="17" height="42" rx="3" fill="url(#barGrad)"/>
   <text x="508.0" y="196" class="mono legend" text-anchor="middle">21</text>
-  <rect x="521.0" y="158" width="17" height="20" rx="3" fill="url(#barGrad)"/>
+  <rect x="521.0" y="141" width="17" height="37" rx="3" fill="url(#barGrad)"/>
   <text x="529.5" y="196" class="mono legend" text-anchor="middle">22</text>
   <rect x="542.5" y="168" width="17" height="10" rx="3" fill="url(#barGrad)"/>
   <text x="551.0" y="196" class="mono legend" text-anchor="middle">23</text>
