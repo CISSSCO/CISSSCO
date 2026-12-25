@@ -59,11 +59,11 @@
   <text x="314.5" y="196" class="mono legend" text-anchor="middle">12</text>
   <rect x="327.5" y="145" width="17" height="33" rx="3" fill="url(#barGrad)"/>
   <text x="336.0" y="196" class="mono legend" text-anchor="middle">13</text>
-  <rect x="349.0" y="120" width="17" height="58" rx="3" fill="url(#barGrad)"/>
+  <rect x="349.0" y="116" width="17" height="62" rx="3" fill="url(#barGrad)"/>
   <text x="357.5" y="196" class="mono legend" text-anchor="middle">14</text>
   <rect x="370.5" y="107" width="17" height="71" rx="3" fill="url(#barGrad)"/>
   <text x="379.0" y="196" class="mono legend" text-anchor="middle">15</text>
-  <rect x="392.0" y="125" width="17" height="53" rx="3" fill="url(#barGrad)"/>
+  <rect x="392.0" y="129" width="17" height="49" rx="3" fill="url(#barGrad)"/>
   <text x="400.5" y="196" class="mono legend" text-anchor="middle">16</text>
   <rect x="413.5" y="136" width="17" height="42" rx="3" fill="url(#barGrad)"/>
   <text x="422.0" y="196" class="mono legend" text-anchor="middle">17</text>
