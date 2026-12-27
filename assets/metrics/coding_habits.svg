@@ -61,7 +61,7 @@
   <text x="336.0" y="196" class="mono legend" text-anchor="middle">13</text>
   <rect x="349.0" y="120" width="17" height="58" rx="3" fill="url(#barGrad)"/>
   <text x="357.5" y="196" class="mono legend" text-anchor="middle">14</text>
-  <rect x="370.5" y="116" width="17" height="62" rx="3" fill="url(#barGrad)"/>
+  <rect x="370.5" y="120" width="17" height="58" rx="3" fill="url(#barGrad)"/>
   <text x="379.0" y="196" class="mono legend" text-anchor="middle">15</text>
   <rect x="392.0" y="129" width="17" height="49" rx="3" fill="url(#barGrad)"/>
   <text x="400.5" y="196" class="mono legend" text-anchor="middle">16</text>
@@ -75,7 +75,7 @@
   <text x="486.5" y="196" class="mono legend" text-anchor="middle">20</text>
   <rect x="499.5" y="143" width="17" height="35" rx="3" fill="url(#barGrad)"/>
   <text x="508.0" y="196" class="mono legend" text-anchor="middle">21</text>
-  <rect x="521.0" y="129" width="17" height="49" rx="3" fill="url(#barGrad)"/>
+  <rect x="521.0" y="125" width="17" height="53" rx="3" fill="url(#barGrad)"/>
   <text x="529.5" y="196" class="mono legend" text-anchor="middle">22</text>
   <rect x="542.5" y="174" width="17" height="4" rx="3" fill="url(#barGrad)"/>
   <text x="551.0" y="196" class="mono legend" text-anchor="middle">23</text>
