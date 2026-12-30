@@ -33,7 +33,7 @@
   <text x="46" y="78" class="mono label">HOURLY COMPUTATION &amp; COMMIT DISTRIBUTION</text>
   <rect x="48.0" y="174" width="17" height="4" rx="3" fill="url(#barGrad)"/>
   <text x="56.5" y="196" class="mono legend" text-anchor="middle">00</text>
-  <rect x="69.5" y="178" width="17" height="0" rx="3" fill="url(#barGrad)"/>
+  <rect x="69.5" y="174" width="17" height="4" rx="3" fill="url(#barGrad)"/>
   <text x="78.0" y="196" class="mono legend" text-anchor="middle">01</text>
   <rect x="91.0" y="178" width="17" height="0" rx="3" fill="url(#barGrad)"/>
   <text x="99.5" y="196" class="mono legend" text-anchor="middle">02</text>
@@ -61,7 +61,7 @@
   <text x="336.0" y="196" class="mono legend" text-anchor="middle">13</text>
   <rect x="349.0" y="120" width="17" height="58" rx="3" fill="url(#barGrad)"/>
   <text x="357.5" y="196" class="mono legend" text-anchor="middle">14</text>
-  <rect x="370.5" y="120" width="17" height="58" rx="3" fill="url(#barGrad)"/>
+  <rect x="370.5" y="125" width="17" height="53" rx="3" fill="url(#barGrad)"/>
   <text x="379.0" y="196" class="mono legend" text-anchor="middle">15</text>
   <rect x="392.0" y="129" width="17" height="49" rx="3" fill="url(#barGrad)"/>
   <text x="400.5" y="196" class="mono legend" text-anchor="middle">16</text>
